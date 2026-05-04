@@ -1,0 +1,14 @@
+h1{
+    text-align: center;
+    background-color: rgb(164, 227, 227);
+}
+#input{
+    text-align: center;
+
+}
+#submit{
+    padding: 10px 25px;
+    background-color: aquamarine;
+    border-color: antiquewhite;
+    border-radius: 8px;
+}
